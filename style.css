@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; background: linear-gradient(135deg, #1a1a2e, #16213e); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+.container { text-align: center; color: white; padding: 2rem; max-width: 420px; width: 100%; }
+h1 { font-size: 2rem; margin-bottom: 1.5rem; color: #e94560; }
+.scoreboard { display: flex; justify-content: center; gap: 1.5rem; margin-bottom: 2rem; }
+.score { display: flex; flex-direction: column; align-items: center; background: rgba(255,255,255,0.1); padding: 1rem 1.5rem; border-radius: 12px; min-width: 80px; }
+.score span { font-size: 0.85rem; color: #aaa; margin-bottom: 0.3rem; }
+.score strong { font-size: 2rem; }
+.score.draws strong { color: #f6ad55; }
+.battle-area { display: flex; justify-content: center; align-items: center; gap: 2rem; margin-bottom: 1rem; height: 120px; }
+.hand { font-size: 4rem; transition: transform 0.3s; }
+.hand.cpu { transform: scaleX(-1); }
+.vs { font-size: 1.5rem; color: #aaa; font-weight: bold; }
+.result-text { font-size: 1.3rem; font-weight: 600; margin-bottom: 1.5rem; min-height: 2rem; }
+.choices { display: flex; gap: 1rem; justify-content: center; margin-bottom: 1rem; }
+.choice-btn { font-size: 2.5rem; background: rgba(255,255,255,0.1); border: 3px solid rgba(255,255,255,0.2); border-radius: 50%; width: 80px; height: 80px; cursor: pointer; transition: all 0.2s; }
+.choice-btn:hover { transform: scale(1.1); border-color: #e94560; background: rgba(233,69,96,0.2); }
+.reset-btn { background: transparent; color: #aaa; border: 1px solid #aaa; padding: 0.5rem 1.5rem; border-radius: 6px; cursor: pointer; font-size: 0.9rem; margin-top: 0.5rem; transition: all 0.2s; }
+.reset-btn:hover { background: rgba(255,255,255,0.1); }
+@keyframes shake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-10px)} 75%{transform:translateX(10px)} }
+.shaking { animation: shake 0.4s ease; }
